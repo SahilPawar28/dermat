@@ -2,7 +2,7 @@ import React, { useContext, useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { AuthContext } from '../App';
 import axios from 'axios';
-import { FiCalendar, FiShoppingBag, FiScan, FiMessageCircle, FiMic } from 'react-icons/fi';
+import { FiCalendar, FiShoppingBag, FiCrosshair, FiMessageCircle, FiMic } from 'react-icons/fi';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
