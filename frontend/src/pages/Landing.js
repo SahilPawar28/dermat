@@ -1,7 +1,7 @@
 import React, { useContext } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { AuthContext } from '../App';
-import { FiCalendar, FiShoppingBag, FiMessageCircle, FiScan, FiMic } from 'react-icons/fi';
+import { FiCalendar, FiShoppingBag, FiMessageCircle, FiCrosshair, FiMic } from 'react-icons/fi';
 
 const Landing = () => {
   const navigate = useNavigate();
