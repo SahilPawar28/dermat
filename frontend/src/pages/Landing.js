@@ -88,7 +88,7 @@ const Landing = () => {
             </div>
 
             <div className="feature-card" data-testid="feature-ai-analysis">
-              <div className="feature-icon"><FiScan /></div>
+              <div className="feature-icon"><FiCrosshair /></div>
               <h3>AI Skin Analysis</h3>
               <p>Upload skin images for instant AI-powered analysis. Get preliminary diagnosis and severity assessment.</p>
             </div>
