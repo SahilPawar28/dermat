@@ -77,7 +77,7 @@ const PatientDashboard = () => {
             style={{cursor: 'pointer'}}
             data-testid="quick-action-analysis"
           >
-            <FiScan size={48} color="#667eea" />
+            <FiCrosshair size={48} color="#667eea" />
             <h3 style={{marginTop: '1rem', marginBottom: '0.5rem'}}>AI Skin Analysis</h3>
             <p style={{color: '#718096'}}>Upload images for instant AI-powered diagnosis</p>
           </div>
